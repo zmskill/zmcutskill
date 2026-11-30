@@ -13,7 +13,7 @@
 ## 核心内容
 
 - **238 个小零件镜头库**：将 120+ 个完整镜头按动作拆成 1–6 秒独立零件，分 12 类用途（痛点、钩子、输入、点击确认、结果登场、功能演示、证据、列举、字卡、转场、过渡动作、品牌落版），每个零件配有代码入口、压缩样片、12 格抽帧图与落点数据（`references/parts-own/INDEX.md`）。
-- **277 个本地音效库**：按 22 类用途整理，全部预量好时长、对齐点与响度，录音优先（`assets/sfx-library/`）；库里没有合适的支持 `tools/zm_sfx_synth.py` 现场合成，也可走 Freesound CC0 兜底。
+- **218 个精选本地音效库**：按 22 类用途整理，全部预量好时长、对齐点与响度，录音优先（`assets/sfx-library/`）；库里没有合适的支持 `tools/zm_sfx_synth.py` 现场合成，也可走 Freesound CC0 兜底。
 - **音乐总指挥 + 3D 连续运镜 + 丝滑运动模型**：
   - 音乐先行：拍点检测 → 反拍校验 → 情绪三数画像 → 小节线剪歌 → 波形实测响点（`hitF` / `onF`，画面早声音 1 帧）；
   - 3D 连续空间运镜（`World` / `Stage` / `camMoves`），开真实运动模糊；转场只用"飞过去 / 速度接力硬切（`relay`）/ 同物接续"；
@@ -73,7 +73,7 @@ npx -y skills add zmskill/zmcutskill -g --all
 ## 说明与版权条款
 
 - 素材库（`remotion/public/library/`）中的人像、照片、品牌图标为**占位图**，正式做片时替换为目标产品的真实素材；10 款中文字体采用 SIL OFL 1.1 许可（许可见 `remotion/public/library/fonts/licenses/`）。
-- 音效库中 58 个为 CC0，219 个来自 Sonniss GDC 2026 免费音效包（按 Sonniss 协议使用，不得原样单独出售、不得用于训练 AI，原协议见 `assets/sfx-library/Sonniss-GDC-License.pdf`；另附 `tools/sfx_rebuild.py` 供按原包重建）。
+- 音效库中 50 个为 CC0，168 个来自 Sonniss GDC 2026 免费音效包（按 Sonniss 协议使用，不得原样单独出售、不得用于训练 AI，原协议见 `assets/sfx-library/Sonniss-GDC-License.pdf`；另附 `tools/sfx_rebuild.py` 供按原包重建）。
 - 镜头卡"来源"栏如实记录了参考学习动态语法的公开作品，仅学动作，画面、文案与代码均独立设计编写。
 - 做出来的片子要公开发布，请自行确认所用背景音乐、图片与产品素材的授权；渲染引擎 Remotion 个人与 3 人以内公司免费，详见 [Remotion License](https://www.remotion.dev/license)。
 - 本项目版权与使用条款见 [LICENSE.md](LICENSE.md)（版权所有 © 2026 逐梦，保留所有权利；与 `zmcutskill` 一致）。

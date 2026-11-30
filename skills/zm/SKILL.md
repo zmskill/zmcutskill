@@ -16,7 +16,7 @@ description: 逐梦 AI 剪辑 Skill 合集（zmcutskill）的总调度台与统�
 在路由或回复之前，定位本 `SKILL.md` 所在目录，静默执行版本检查脚本：
 
 ```bash
-python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.0"
+python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.1"
 ```
 
 - **有输出时**：将输出内容放在本次最终回复的最末尾，单独成段：
@@ -30,7 +30,7 @@ python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.0"
 
 ### 情况 A：用户明确要求更新或检查版本
 - 要求更新（或上一条更新提醒后回复 `1`）→ 直接走「四、一键更新」。
-- 只问现在是什么版本 / 有没有新版 → 跑 `python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.0" --force` 并如实回答，不擅自执行更新。
+- 只问现在是什么版本 / 有没有新版 → 跑 `python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.1" --force` 并如实回答，不擅自执行更新。
 
 ### 情况 B：用户已经给出了视频需求或素材 → 直接定位并执行对应 Skill
 在同一安装根目录下查找兄弟 Skill（常见位置：本 Skill 上一级目录 `../<skill-name>/SKILL.md`，或 `~/.agents/skills/<skill-name>/SKILL.md`、`~/.claude/skills/<skill-name>/SKILL.md`）：
@@ -50,7 +50,7 @@ python3 "<本 SKILL.md 所在目录>/scripts/check-update.py" "1.3.0"
 > 你好！这里是 **zmcutskill（逐梦 AI 剪辑合集）**，现在能直接帮你做两类视频：
 >
 > 1. **口播内容视觉化**（`zm-talk-visual`）：把你录好、剪完气口的口播视频（横屏/竖屏都行）和相关截图素材发我，逐句配上画面、动效、字幕和音效。
-> 2. **宣传片自由**（`zm-promo-freedom`）：把你的软件/网站产品和一首有授权的 BGM 发我，我来找真实痛点、采真实页面、用 238 个镜头零件和 277 个本地音效做出卡点丝滑的产品宣传片。
+> 2. **宣传片自由**（`zm-promo-freedom`）：把你的软件/网站产品和一首有授权的 BGM 发我，我来找真实痛点、采真实页面、用 238 个镜头零件和 218 个精选本地音效做出卡点丝滑的产品宣传片。
 >
 > **怎么开始**：直接告诉我你要做哪一类，把素材文件夹或产品网址发过来就行；第一次用时我会先帮你查一遍电脑环境，缺的东西问过你再装。
 

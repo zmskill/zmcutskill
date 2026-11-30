@@ -1,6 +1,6 @@
 ---
 name: zm-promo-freedom
-description: 宣传片自由（zm-promo-freedom）：用真实产品页面、238 个小零件镜头库、277 个本地音效库、3D 空间连续运镜和 Remotion 制作卡点丝滑的产品宣传片。支持从真实痛点到成片交付的全流程制作、单镜头动效制作，以及为已有视频/镜头配音、换音与音画对齐。Create cinematic, beat-synced product promo videos from web/software products using Remotion, real UI captures, 238 modular motion parts, 3D continuous camera movement, and a local 277-SFX library.
+description: 宣传片自由（zm-promo-freedom）：用真实产品页面、238 个小零件镜头库、218 个精选本地音效库、3D 空间连续运镜和 Remotion 制作卡点丝滑的产品宣传片。支持从真实痛点到成片交付的全流程制作、单镜头动效制作，以及为已有视频/镜头配音、换音与音画对齐。Create cinematic, beat-synced product promo videos from web/software products using Remotion, real UI captures, 238 modular motion parts, 3D continuous camera movement, and a curated local 218-SFX library.
 ---
 
 # 宣传片自由（zm-promo-freedom）
@@ -78,7 +78,7 @@ python3 $SKILL/tools/doctor.py
 | 资产 | 位置 | 说明 |
 |---|---|---|
 | 238 个小零件镜头库 | `references/parts-own/INDEX.md`、`demos-own/parts/`、`gallery/api/parts-own.json` & `parts-landings.json` | 12 类用途，1–6 秒独立动作；`shots-own/`、`groups-own/` 仅换内容时查阅 |
-| 277 个本地音效库 | `assets/sfx-library/`、`references/sfx-kinds.md` | 219 Sonniss GDC 2026 + 58 CC0，预量好时长/对齐点/响度，录音优先 |
+| 218 个精选本地音效库 | `assets/sfx-library/`、`references/sfx-kinds.md` | 168 Sonniss GDC 2026 + 50 CC0，预量好时长/对齐点/响度，录音优先 |
 | 渲染底座与字体素材 | `remotion/`、`remotion/public/library/`、`remotion/public/textures/` | 独立 Remotion 工程、10 款 SIL OFL 1.1 中文字体、占位素材与来源清单 |
 | 核心代码组件 | `assets/lib/helpers/` | `world.tsx`、`partPlay.tsx`、`mix.ts`、`beatLand.ts`、`polish.tsx`、`groupClock.ts`、`plane.ts`、`rand.ts` |
 | 自动化工具链 | `tools/`、`assets/scripts/` | 体检安装、节拍实测、剪歌、合拍、音量计算、合成音效、十项量片、两道关口、双入口采集 |

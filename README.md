@@ -4,7 +4,7 @@
 
 **逐梦的 AI 剪辑 Skill 合集 —— 不会 AE、没有动效和剪辑团队，也能让 AI 直接做出能发的成片**
 
-[![Version](https://img.shields.io/badge/version-1.3.0-2563EB.svg?style=flat-square)](VERSION)
+[![Version](https://img.shields.io/badge/version-1.3.1-2563EB.svg?style=flat-square)](VERSION)
 [![Skills](https://img.shields.io/badge/skills-3%20%E4%B8%AA-0EA5E9.svg?style=flat-square)](#有哪些-skill)
 [![Engine](https://img.shields.io/badge/render-Remotion-7C3AED.svg?style=flat-square)](https://www.remotion.dev)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-16A34A.svg?style=flat-square)](LICENSE.md)
@@ -30,8 +30,8 @@
 | Skill | 一句话说明 | 核心资产与亮点 | 详细说明 |
 | --- | --- | --- | --- |
 | **[`/zm`](skills/zm/SKILL.md)**<br/>**总调度台** `入口` | 不知道用哪个时直接找它：自动分诊、新手引导、静默版本提醒与一键更新 | 记住这一个入口就够用 · 24 小时静默查新版 · 回复 `1` 一键更新 | [直接开始 ↓](#快速开始) |
-| **[`/zm-promo-freedom`](skills/zm-promo-freedom/SKILL.md)**<br/>**宣传片自由** `NEW` | 给软件、Web、AI 产品或新功能做电影感卡点宣传片 | 238 个小零件镜头库 · 277 个本地音效 · 音乐总指挥 · 3D 连续运镜 · 十项量片 + 独立盲审 | [查看详情 ↓](#宣传片自由) |
-| **[`/zm-talk-visual`](skills/zm-talk-visual/SKILL.md)**<br/>**口播内容视觉化** | 给录好剪完气口的口播逐句配画面、动效、字幕与音效 | 4 套视觉风格（横屏 + 竖屏）· 离线听写逐字对齐 · 209 个本地音效 · 分段确认交付 | [查看详情 ↓](#口播内容视觉化) |
+| **[`/zm-promo-freedom`](skills/zm-promo-freedom/SKILL.md)**<br/>**宣传片自由** `NEW` | 给软件、Web、AI 产品或新功能做电影感卡点宣传片 | 238 个小零件镜头库 · 218 个精选本地音效 · 音乐总指挥 · 3D 连续运镜 · 十项量片 + 独立盲审 | [查看详情 ↓](#宣传片自由) |
+| **[`/zm-talk-visual`](skills/zm-talk-visual/SKILL.md)**<br/>**口播内容视觉化** | 给录好剪完气口的口播逐句配画面、动效、字幕与音效 | 4 套视觉风格（横屏 + 竖屏）· 离线听写逐字对齐 · 218 个精选本地音效 · 分段确认交付 | [查看详情 ↓](#口播内容视觉化) |
 
 > 更多剪辑类 Skill 陆续加入中。点右上角 **Star** 或 **Watch**，更新时第一时间看到。
 
@@ -98,7 +98,7 @@ npx -y skills add zmskill/zmcutskill -g --all
 
 **核心资产与机制**：
 - **238 个小零件镜头库**：将 120+ 个完整镜头按动作拆成 1–6 秒独立零件，按用途分 12 类（痛点、钩子、输入、点击确认、结果登场、功能演示、证据、列举、字卡、转场、过渡动作、品牌落版），每个配有代码入口、样片、12 格抽帧图与落点数据
-- **277 个本地音效库**：按 22 类整理，预量好时长、对齐点与响度（录音优先），库里没有合适的支持代码现场合成或 Freesound 兜底
+- **218 个精选本地音效库**：按 22 类整理，预量好时长、对齐点与响度（录音优先），库里没有合适的支持代码现场合成或 Freesound 兜底
 - **音乐总指挥 + 3D 连续运镜 + 丝滑运动模型**：波形实测拍点（画面早声音 1 帧）、3D 空间连续飞行带真实运动模糊、速度鼓包与速度接力硬切、零件原速播完不冻帧
 - **三道质检 + 自动化工具链**：关口一（纸上强校验）→ 半尺寸小样量片自查 → 十项成片量片 + 全新独立盲审终检 + 关口二交付校验
 - **素材与字体库**：人像、照片、品牌图标为同名占位图，开箱可直接渲染，做片时替换为目标产品真实素材（原来源见 `remotion/public/library/来源清单.md`）；另内置 10 款 SIL OFL 1.1 免费商用中文字体
@@ -224,6 +224,6 @@ npx -y skills add zmskill/zmcutskill -g --all
 
 ## 音效与版权条款
 
-- **音效**：口播内容视觉化自带 209 个音效（Sonniss 167 + CC0 42）；宣传片自由自带 277 个音效（Sonniss 219 + CC0 58）。Sonniss 音效来自 [GDC 2026 免费音效包](https://gdc.sonniss.com)，免版税、可商用、无需署名，**不得原样单独出售，也不得用于训练或开发 AI**。
+- **音效**：口播内容视觉化与宣传片自由均自带同一套精简精选的 218 个本地音效（Sonniss 168 + CC0 50）。Sonniss 音效来自 [GDC 2026 免费音效包](https://gdc.sonniss.com)，免版税、可商用、无需署名，**不得原样单独出售，也不得用于训练或开发 AI**。
 - **版权与使用条款**：版权归逐梦所有，保留所有权利。可免费安装、使用，用来做自己的视频或给客户做视频赚钱都没问题；未经书面许可，不得转载、再分发、打包进其他产品/课程、出售、公开发布修改版或用于训练 AI。完整条款见 [LICENSE.md](LICENSE.md)。
 - 申请书面许可、咨询条款或商务合作：`zmxuskill@163.com`
